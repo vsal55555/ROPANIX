@@ -164,8 +164,6 @@ Overall, the application demonstrates how a lightweight frontend solution — po
 
 Data Engineering Capstone Project
 
-## 🎥 Project Demo
-
-Watch the complete project demo here:
+## 🎥 Project Link
 
 🔗 [click me!](https://bishalshrestha.notion.site/Built-Deployed-a-Nepal-Land-Area-Converter-362769801fd6800abb1bd5388a864f9c)
